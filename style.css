@@ -1,0 +1,15 @@
+*{
+  font-family: "Roboto", sans-serif;
+}
+
+h1,h2,h3{
+  font-family: "Bebas Neue", sans-serif;
+}
+
+.button-linear-gradient {
+  background: linear-gradient(
+    180deg,
+    rgba(74, 188, 70, 1) 0%,   
+    rgba(133, 160, 25, 1) 100%  
+  );
+}
